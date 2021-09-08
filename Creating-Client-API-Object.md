@@ -1,1 +1,1 @@
-`val api = ClientApi("https://panel/api/client/", "XXXXXXXX API KEY XXXXXXX")`
+`val clientApi = ClientApi("https://panel/api/client/", "XXXXXXXX API KEY XXXXXXX")`
